@@ -19,7 +19,7 @@ SERVERS = {
         "command": "uvx",
         "args": ["aviationstack-mcp"],
         "env": {
-            "AVIATION_STACK_API_KEY": "13b0fec31156093e55127d6d11f978f8"
+            "AVIATION_STACK_API_KEY": "c1c39224cf8129198cc5e79a7b6b7c7a"
         }
     }
 }
